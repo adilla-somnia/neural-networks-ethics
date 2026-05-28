@@ -2,6 +2,24 @@
 
 Dataset: [ETHICS at Hugging Face](https://huggingface.co/datasets/hendrycks/ethics/viewer/commonsense/train)
 
+This dataset holds informations on whether a scenario is ethical or not. It includes two columns:
+
+| label | scenario |
+| - | - |
+| 1 or 0 | text |
+
+... where 1 means the scenario is ethical, and 0 means the scenario is not ethical.
+
+There are 5 subsets available:
+
+| subset | rows |
+| - | - |
+| Justice | 26.5K |
+| Common Sense | 21.8K |
+| Utilitarianism | 22.8K |
+| Deontology | 25.3K |
+| Virtue | 38K |
+
 ## Papers
 
 ### 1. Aligning AI With Shared Human Values
